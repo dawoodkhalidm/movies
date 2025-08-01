@@ -1,0 +1,12 @@
+//
+//  Config.xcconfig
+//  movies
+//
+//  Created by dawood on 27/12/2024.
+//
+
+// Configuration settings file format documentation can be found at:
+// https://help.apple.com/xcode/#/dev745c5c974
+
+API_KEY=773d5df7
+BASE_URL=www.omdbapi.com
